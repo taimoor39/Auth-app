@@ -1,0 +1,16 @@
+html, body {
+    height: 100%;
+}
+
+.form-signin {
+    max-width: 400px;
+    padding: 1rem;
+}
+
+body.bg-body-tertiary {
+    background-color: #f8f9fa !important;
+}
+
+#user-image {
+    object-fit: cover;
+}
